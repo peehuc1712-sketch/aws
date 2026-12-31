@@ -113,9 +113,10 @@ window.PAGES["exam-history"] = {
         <article class="history-card">
           <div class="history-card-banner is-fail">Fail</div>
           <div class="history-card-badge is-fail" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
             </svg>
           </div>
           <div class="history-card-body">
@@ -137,12 +138,12 @@ window.PAGES["exam-history"] = {
         </article>
 
         <article class="history-card">
-          <div class="history-card-banner is-pass">Pass</div>
-          <div class="history-card-badge is-pass" aria-hidden="true">
+          <div class="history-card-banner is-fail">Fail</div>
+          <div class="history-card-badge is-fail" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="9.5" r="6" />
-              <polygon points="12 5.7 13.1 8 15.6 8.3 13.8 10 14.3 12.5 12 11.3 9.7 12.5 10.2 10 8.4 8.3 10.9 8" />
-              <polyline points="8.5 14.5 7.5 21 12 18.8 16.5 21 15.5 14.5" />
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              <line x1="12" y1="9" x2="12" y2="13" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
             </svg>
           </div>
           <div class="history-card-body">
@@ -184,8 +185,8 @@ window.PAGES["exam-history"] = {
 
     container.querySelector("#downloadClfScoreBtn").addEventListener("click", () => {
       const link = document.createElement("a");
-      link.href = "score-report-clf.pdf";
-      link.download = "AWS_Certified_Cloud_Practitioner_Score_Report.pdf";
+      link.href = "AWS Certified Cloud Practitioner.pdf";
+      link.download = "AWS Certified Cloud Practitioner.pdf";
       document.body.appendChild(link);
       link.click();
       link.remove();
@@ -193,8 +194,8 @@ window.PAGES["exam-history"] = {
 
     container.querySelector("#downloadScoreBtn").addEventListener("click", () => {
       const link = document.createElement("a");
-      link.href = "score-report.pdf";
-      link.download = "AWS_Certified_AI_Practitioner_Score_Report.pdf";
+      link.href = "AWS Certified AI Practitioner.pdf";
+      link.download = "AWS Certified AI Practitioner.pdf";
       document.body.appendChild(link);
       link.click();
       link.remove();

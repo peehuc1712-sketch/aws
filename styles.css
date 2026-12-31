@@ -1296,7 +1296,7 @@ button {
 }
 
 .history-card-banner.is-fail {
-  background-color: #b82121;
+  background-color: #060f1f;
 }
 
 .history-card-badge {
@@ -1319,7 +1319,7 @@ button {
 }
 
 .history-card-badge.is-fail {
-  color: #b82121;
+  color: #9b2c1a;
 }
 
 .history-card-body {
