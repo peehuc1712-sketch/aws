@@ -1295,6 +1295,10 @@ button {
   background-color: #118200;
 }
 
+.history-card-banner.is-fail {
+  background-color: #b82121;
+}
+
 .history-card-badge {
   position: absolute;
   top: 12px;
@@ -1312,6 +1316,10 @@ button {
 
 .history-card-badge.is-pass {
   color: #118200;
+}
+
+.history-card-badge.is-fail {
+  color: #b82121;
 }
 
 .history-card-body {

@@ -27,14 +27,14 @@ window.PAGES["account"] = {
             <div class="form-field is-disabled">
               <label class="form-label" for="firstName">First Name</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="firstName" type="text" value="Monika" disabled />
+                <input class="form-input" id="firstName" type="text" value="Peehu" disabled />
               </div>
             </div>
 
             <div class="form-field is-disabled">
               <label class="form-label" for="lastName">Last Name</label>
               <div class="form-control-wrap">
-                <input class="form-input" id="lastName" type="text" value="Goyal" disabled />
+                <input class="form-input" id="lastName" type="text" value="Chirwariya" disabled />
               </div>
             </div>
 

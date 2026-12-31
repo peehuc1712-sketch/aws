@@ -111,12 +111,11 @@ window.PAGES["exam-history"] = {
       <!-- Exam History Card Grid -->
       <section class="history-cards-grid" id="historyCardsGrid" aria-label="Exam history records">
         <article class="history-card">
-          <div class="history-card-banner is-pass">Pass</div>
-          <div class="history-card-badge is-pass" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="9.5" r="6" />
-              <polygon points="12 5.7 13.1 8 15.6 8.3 13.8 10 14.3 12.5 12 11.3 9.7 12.5 10.2 10 8.4 8.3 10.9 8" />
-              <polyline points="8.5 14.5 7.5 21 12 18.8 16.5 21 15.5 14.5" />
+          <div class="history-card-banner is-fail">Fail</div>
+          <div class="history-card-badge is-fail" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
             </svg>
           </div>
           <div class="history-card-body">
@@ -124,7 +123,7 @@ window.PAGES["exam-history"] = {
             <h3 class="history-card-title">AWS Certified Cloud Practitioner</h3>
             <p class="history-card-code">CLF-C02</p>
             <div class="history-card-meta">EXAM DATE<strong>2026-12-31</strong></div>
-            <div class="history-card-meta">REGISTRATION NUMBER<strong>555340096</strong></div>
+            <div class="history-card-meta">REGISTRATION NUMBER<strong>553807880</strong></div>
           </div>
           <div class="history-card-footer">
             <button class="history-download-btn" type="button" id="downloadClfScoreBtn" title="Download score report" aria-label="Download AWS Certified Cloud Practitioner score report">

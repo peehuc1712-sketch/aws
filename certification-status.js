@@ -120,7 +120,7 @@ window.PAGES["certification-status"] = {
             </div>
           </div>
 
-          <span id="paginationRange">1–2 / 2</span>
+          <span id="paginationRange">0–0 / 0</span>
 
           <div class="pagination-controls" aria-label="Pagination">
             <button class="page-btn" type="button" disabled aria-label="First page">
@@ -151,73 +151,9 @@ window.PAGES["certification-status"] = {
 
       <!-- Certification Cards Grid -->
       <section class="history-cards-grid" id="certCardsGrid" aria-label="Active certifications">
-        <article class="history-card">
-          <div class="history-card-banner is-pass">Active</div>
-          <div class="history-card-badge is-pass" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="20 6 9 17 4 12" />
-            </svg>
-          </div>
-          <div class="history-card-body">
-            <div class="history-card-group">FOUNDATIONAL</div>
-            <h3 class="history-card-title">AWS Certified Cloud Practitioner</h3>
-            <p class="history-card-code">CLF-C02</p>
-            <div class="history-card-meta">ACTIVE DATE<strong>2026-12-31</strong></div>
-            <div class="history-card-meta">EXPIRATION DATE<strong>2029-12-31</strong></div>
-            <div class="history-card-meta">VALIDATION CODE<strong>485b597284e6446097200e29ceed39d3</strong></div>
-          </div>
-          <div class="history-card-footer" style="justify-content: space-between; gap: 12px;">
-            <button
-              class="history-download-btn"
-              type="button"
-              id="downloadClfCertBtn"
-              title="Download certificate"
-              aria-label="Download AWS Certified Cloud Practitioner certificate"
-              style="gap: 6px; font-size: 11px; font-weight: 600; color: #0073bb;"
-            >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
-              <span>Download certificate</span>
-            </button>
-          </div>
-        </article>
-
-        <article class="history-card">
-          <div class="history-card-banner is-pass">Active</div>
-          <div class="history-card-badge is-pass" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="20 6 9 17 4 12" />
-            </svg>
-          </div>
-          <div class="history-card-body">
-            <div class="history-card-group">FOUNDATIONAL</div>
-            <h3 class="history-card-title">AWS Certified AI Practitioner</h3>
-            <p class="history-card-code">AIF-C01</p>
-            <div class="history-card-meta">ACTIVE DATE<strong>2026-12-24</strong></div>
-            <div class="history-card-meta">EXPIRATION DATE<strong>2029-12-24</strong></div>
-            <div class="history-card-meta">VALIDATION CODE<strong>fb8b0bcc887a4444ac34f12a93e2c8cf</strong></div>
-          </div>
-          <div class="history-card-footer" style="justify-content: space-between; gap: 12px;">
-            <button
-              class="history-download-btn"
-              type="button"
-              id="downloadCertBtn"
-              title="Download certificate"
-              aria-label="Download AWS Certified AI Practitioner certificate"
-              style="gap: 6px; font-size: 11px; font-weight: 600; color: #0073bb;"
-            >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
-              <span>Download certificate</span>
-            </button>
-          </div>
-        </article>
+        <div class="card" style="grid-column: 1 / -1; padding: 28px 26px; color: #555555; font-size: 13.5px;">
+          No active certifications found.
+        </div>
       </section>
     `;
   },
@@ -237,24 +173,6 @@ window.PAGES["certification-status"] = {
 
     gridBtn.addEventListener("click", () => setView("grid"));
     listBtn.addEventListener("click", () => setView("list"));
-
-    container.querySelector("#downloadClfCertBtn").addEventListener("click", () => {
-      const link = document.createElement("a");
-      link.href = "certificate-clf.pdf";
-      link.download = "AWS_Certified_Cloud_Practitioner_Certificate.pdf";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-    });
-
-    container.querySelector("#downloadCertBtn").addEventListener("click", () => {
-      const link = document.createElement("a");
-      link.href = "certificate.pdf";
-      link.download = "AWS_Certified_AI_Practitioner_Certificate.pdf";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-    });
 
     container.querySelectorAll(".sort-option").forEach((btn) => {
       btn.addEventListener("click", () => {
