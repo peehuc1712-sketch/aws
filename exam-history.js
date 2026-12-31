@@ -89,7 +89,7 @@ window.PAGES["exam-history"] = {
             </div>
           </div>
 
-          <span>1–1 / 1</span>
+          <span>1–2 / 2</span>
 
           <div class="pagination-controls">
             <button class="page-btn" type="button" disabled aria-label="First page">
@@ -121,13 +121,40 @@ window.PAGES["exam-history"] = {
           </div>
           <div class="history-card-body">
             <div class="history-card-group">FOUNDATIONAL</div>
+            <h3 class="history-card-title">AWS Certified Cloud Practitioner</h3>
+            <p class="history-card-code">CLF-C02</p>
+            <div class="history-card-meta">EXAM DATE<strong>2026-12-31</strong></div>
+            <div class="history-card-meta">REGISTRATION NUMBER<strong>555340096</strong></div>
+          </div>
+          <div class="history-card-footer">
+            <button class="history-download-btn" type="button" id="downloadClfScoreBtn" title="Download score report" aria-label="Download AWS Certified Cloud Practitioner score report">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="history-card">
+          <div class="history-card-banner is-pass">Pass</div>
+          <div class="history-card-badge is-pass" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="9.5" r="6" />
+              <polygon points="12 5.7 13.1 8 15.6 8.3 13.8 10 14.3 12.5 12 11.3 9.7 12.5 10.2 10 8.4 8.3 10.9 8" />
+              <polyline points="8.5 14.5 7.5 21 12 18.8 16.5 21 15.5 14.5" />
+            </svg>
+          </div>
+          <div class="history-card-body">
+            <div class="history-card-group">FOUNDATIONAL</div>
             <h3 class="history-card-title">AWS Certified AI Practitioner</h3>
             <p class="history-card-code">AIF-C01</p>
             <div class="history-card-meta">EXAM DATE<strong>2026-12-24</strong></div>
-            <div class="history-card-meta">REGISTRATION NUMBER<strong>554843976</strong></div>
+            <div class="history-card-meta">REGISTRATION NUMBER<strong>554192000</strong></div>
           </div>
           <div class="history-card-footer">
-            <button class="history-download-btn" type="button" id="downloadScoreBtn" title="Download score report" aria-label="Download score report">
+            <button class="history-download-btn" type="button" id="downloadScoreBtn" title="Download score report" aria-label="Download AWS Certified AI Practitioner score report">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                 <polyline points="7 10 12 15 17 10" />
@@ -154,6 +181,15 @@ window.PAGES["exam-history"] = {
       grid.classList.add("list-view");
       listBtn.classList.add("active");
       gridBtn.classList.remove("active");
+    });
+
+    container.querySelector("#downloadClfScoreBtn").addEventListener("click", () => {
+      const link = document.createElement("a");
+      link.href = "score-report-clf.pdf";
+      link.download = "AWS_Certified_Cloud_Practitioner_Score_Report.pdf";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
     });
 
     container.querySelector("#downloadScoreBtn").addEventListener("click", () => {

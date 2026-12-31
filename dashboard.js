@@ -55,7 +55,7 @@ window.PAGES["dashboard"] = {
         </p>
 
         <p style="margin-bottom: 12px;">
-          <a href="#/schedule-exam"><strong>Manage my Pearson account</strong></a>
+          <a href="pearson-dashboard.html"><strong>Manage my Pearson account</strong></a>
         </p>
         <ul style="margin-bottom: 0; padding-left: 34px;">
           <li>Launch online exams</li>
